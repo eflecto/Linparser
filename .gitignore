@@ -1,0 +1,13 @@
+# IDE / OS Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node (in case of future development)
+node_modules/
+npm-debug.log*
+
+# Exported files
+*.zip
+*.log
